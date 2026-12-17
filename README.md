@@ -16,6 +16,7 @@
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/SarthakBand/LeetCode_Problems/tree/master/0242-valid-anagram) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/SarthakBand/LeetCode_Problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Stack
 |  |
@@ -26,6 +27,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/SarthakBand/LeetCode_Problems/tree/master/0001-two-sum) |
+| [0242-valid-anagram](https://github.com/SarthakBand/LeetCode_Problems/tree/master/0242-valid-anagram) |
 ## Two Pointers
 |  |
 | ------- |
@@ -50,4 +52,8 @@
 | ------- |
 | [0206-reverse-linked-list](https://github.com/SarthakBand/LeetCode_Problems/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/SarthakBand/LeetCode_Problems/tree/master/0234-palindrome-linked-list) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/SarthakBand/LeetCode_Problems/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
